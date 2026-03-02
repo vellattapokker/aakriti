@@ -1,0 +1,18 @@
+.wishlist-page {
+    padding-bottom: var(--spacing-2xl);
+}
+
+.page-header {
+    margin: var(--spacing-2xl) 0;
+    text-align: center;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.empty-state p {
+    margin-bottom: var(--spacing-xl);
+    color: var(--color-text-light);
+}

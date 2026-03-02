@@ -1,0 +1,132 @@
+.contact-page {
+    padding-bottom: 5rem;
+}
+
+.contact-header {
+    text-align: center;
+    margin: var(--spacing-2xl) 0;
+}
+
+.contact-header h1 {
+    font-size: var(--font-size-4xl);
+    margin-bottom: var(--spacing-sm);
+}
+
+.contact-header p {
+    color: var(--color-text-light);
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 5rem;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2xl);
+}
+
+.info-item {
+    display: flex;
+    gap: var(--spacing-lg);
+    align-items: flex-start;
+}
+
+.info-item h3 {
+    font-size: var(--font-size-base);
+    margin-bottom: 4px;
+}
+
+.info-item p {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+}
+
+.social-connect h3 {
+    font-size: var(--font-size-sm);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: var(--spacing-md);
+}
+
+.social-icons {
+    display: flex;
+    gap: var(--spacing-lg);
+}
+
+.social-icons a:hover {
+    color: var(--color-secondary);
+}
+
+/* Contact Form */
+.contact-form-container {
+    background: #FFFFF0;
+    padding: var(--spacing-2xl);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.form-group label {
+    display: block;
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    color: var(--color-text-light);
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    font-family: inherit;
+}
+
+.contact-form button {
+    padding: 16px;
+    margin-top: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+    }
+
+    .contact-header h1 {
+        font-size: var(--font-size-3xl);
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-page {
+        padding-bottom: var(--spacing-2xl);
+    }
+
+    .contact-header {
+        margin: var(--spacing-xl) 0;
+    }
+
+    .contact-header h1 {
+        font-size: var(--font-size-2xl);
+    }
+
+    .contact-form-container {
+        padding: var(--spacing-lg);
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+}
